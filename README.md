@@ -1190,13 +1190,15 @@ This project is a step towards developing stronger skills in database management
 
 ---
 
-# 35. 👨‍💻 AUTHOR
+# 35. 👨‍💻 OUTPUT
 
-**Tanmay Patel**
-
-🎓 BE Information Technology Student
-
-💻 Interested in Data Analytics, SQL, Python, and Database Management.
+<img width="537" height="682" alt="left_join" src="https://github.com/user-attachments/assets/aac4b03b-fb0f-403c-a699-37e93dd6efc7" />
+<img width="470" height="641" alt="inner_join" src="https://github.com/user-attachments/assets/1e8d6433-a9e9-4830-ab3a-d8573b51ffa7" />
+<img width="837" height="287" alt="crud_operations" src="https://github.com/user-attachments/assets/57831077-c1ae-40e0-8856-58556611ece4" />
+<img width="482" height="237" alt="all_tables" src="https://github.com/user-attachments/assets/f33b4c49-542b-445c-85bd-573e8ddb8d79" />
+<img width="457" height="511" alt="window_function" src="https://github.com/user-attachments/assets/483222ed-3063-4a2b-9d09-cdfe5eb6dfb7" />
+<img width="762" height="692" alt="subquery" src="https://github.com/user-attachments/assets/d1715f69-7099-4b47-bcce-6ad69fb11646" />
+<img width="722" height="456" alt="students_table" src="https://github.com/user-attachments/assets/15db53e6-8e80-493b-bdef-bae8d72da47d" />
 
 ### Connect With Me
 
